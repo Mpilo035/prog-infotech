@@ -1,0 +1,139 @@
+2025-06-30 13:16:52,828: Special key pressed: Key.esc
+2025-06-30 13:16:55,290: Special key pressed: Key.esc
+2025-06-30 13:26:41,284: Special key pressed: Key.ctrl_l
+2025-06-30 13:26:41,894: Special key pressed: Key.ctrl_l
+2025-06-30 13:27:14,779: Special key pressed: Key.ctrl_l
+2025-06-30 13:27:23,861: Key pressed: g
+2025-06-30 13:27:24,078: Key pressed: e
+2025-06-30 13:38:03,800: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:04,283: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:04,313: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:04,328: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:04,361: Key pressed: 
+2025-06-30 13:38:06,665: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,149: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,181: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,212: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,243: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,274: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,306: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,337: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,368: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,399: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,422: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,460: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,488: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,503: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,535: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,578: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,604: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,635: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,666: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,682: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,713: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,745: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,776: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,807: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,838: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,869: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,901: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,932: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,954: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:07,985: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,017: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,048: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,079: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,104: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,135: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,166: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,197: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,213: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,244: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,276: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,307: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,338: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,369: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,401: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,435: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,454: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,485: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,517: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,548: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,579: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,612: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,636: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,667: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,698: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,730: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,761: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,792: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,823: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,855: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,871: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,902: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,944: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:08,970: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,001: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,032: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,048: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,079: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,111: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,150: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,168: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,200: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,231: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,262: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,293: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:09,293: Key pressed: 
+2025-06-30 13:38:17,453: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:26,120: Special key pressed: Key.backspace
+2025-06-30 13:38:52,336: Special key pressed: Key.ctrl_l
+2025-06-30 13:38:52,696: Key pressed: 
+2025-06-30 13:39:24,808: Special key pressed: Key.esc
+2025-06-30 13:39:28,365: Special key pressed: Key.esc
+2025-06-30 13:41:35,647: Special key pressed: Key.enter
+2025-06-30 13:41:37,368: Special key pressed: Key.enter
+2025-06-30 13:41:38,071: Special key pressed: Key.enter
+2025-06-30 13:41:47,522: Special key pressed: Key.enter
+2025-06-30 13:41:53,427: Special key pressed: Key.enter
+2025-06-30 13:41:54,177: Special key pressed: Key.enter
+2025-06-30 13:41:54,458: Special key pressed: Key.enter
+2025-06-30 13:41:54,661: Special key pressed: Key.enter
+2025-06-30 13:41:54,849: Special key pressed: Key.enter
+2025-06-30 13:41:54,974: Special key pressed: Key.enter
+2025-06-30 13:42:49,775: Key pressed: m
+2025-06-30 13:42:50,370: Key pressed: p
+2025-06-30 13:42:51,231: Key pressed: i
+2025-06-30 13:42:51,449: Key pressed: l
+2025-06-30 13:42:51,638: Key pressed: o
+2025-06-30 13:42:53,484: Special key pressed: Key.enter
+2025-06-30 13:43:33,991: Special key pressed: Key.ctrl_l
+2025-06-30 13:43:33: [CTRL_L]
+2025-06-30 13:43:35,248: Special key pressed: Key.ctrl_l
+2025-06-30 13:43:35: [CTRL_L]
+2025-06-30 13:43:36,464: Special key pressed: Key.ctrl_l
+2025-06-30 13:43:36: [CTRL_L]
+2025-06-30 13:43:38,851: Special key pressed: Key.ctrl_l
+2025-06-30 13:43:38: [CTRL_L]
+2025-06-30 13:43:39,377: Special key pressed: Key.ctrl_l
+2025-06-30 13:43:39: [CTRL_L]
+2025-06-30 14:16:46: [F7]
+2025-06-30 14:16:47: [DELETE]
+2025-06-30 14:16:47: [BACKSPACE]
+2025-06-30 14:21:13: [CMD]
+2025-06-30 14:21:14: [CMD]
+2025-06-30 14:21:14: [CMD]
+2025-06-30 14:21:14: [CMD]
+2025-06-30 14:21:14: [CMD]
+2025-06-30 14:21:22: [CMD]
+2025-06-30 14:21:22: l
+2025-06-30 14:24:43: v
+2025-06-30 15:06:50: 
+
+2025-06-30 15:07:58: [CTRL_L]
+2025-06-30 15:08:09: [CTRL_L]
+2025-06-30 15:08:37: [CTRL_L]
+2025-06-30 15:08:59: [CTRL_L]
+2025-06-30 15:16:51: [CTRL_L]
+2025-06-30 15:16:52: [CTRL_L]
+2025-08-04 15:15:31: [ESC]
